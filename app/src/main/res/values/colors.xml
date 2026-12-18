@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_light">#091418</color>
+    <color name="bg_white">#FFFFFF</color>
+    <color name="surface_dark">#122026</color>
+    <color name="bg_input">#0B1519</color>
+    <color name="border_light">#1F3540</color>
+    <color name="emerald_dark">#0B2420</color>
+    <color name="emerald_primary">#10B981</color>
+    <color name="emerald_light">#0D2B24</color>
+    <color name="emerald_accent">#34D399</color>
+    <color name="gold_primary">#F5A623</color>
+    <color name="gold_soft">#FCD34D</color>
+    <color name="gold_border">#B8860B</color>
+    <color name="amber_warn">#FBBF24</color>
+    <color name="rose_bg">#2A1215</color>
+    <color name="rose_border">#7F1D1D</color>
+    <color name="rose_text">#F87171</color>
+    <color name="text_dark">#F1F5F9</color>
+    <color name="text_muted">#94A3B8</color>
+</resources>
